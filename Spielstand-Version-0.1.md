@@ -11,7 +11,7 @@ Der Spielstand wird in einem Ordner gespeichert, dessen Name der Name des Spiels
     * Lagerkapazität
     * Ressourcenmenge
       * Für jede Ressource die Anzahl, die enthalten ist (die Anzahl und Reihenfolge der verschiedenen Ressourcen wird anhand des Enums bestimmt).
-  * [Gebäudeliste]()
+  * [Gebäudeliste](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Version-0.1-Gebaeudeliste)
     * Liste der einzelnen Gebäude jeweils nach Typ getrennt (die Anzahl und Reihenfolge der Gebäudetypen wird durch die Reihenfolge des Enums bestimmt).
 * Karte
   * TODO
