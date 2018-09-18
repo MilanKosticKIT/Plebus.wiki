@@ -1,4 +1,3 @@
-# Persistenz
 ## Speicherdateien
 Der Spielstand wird in einem Ordner gespeichert, dessen Name der Name des Spielstands ist. Folgende Dateien sind dort enthalten:
 * Allgemeindatei: Enthält allgemeine Informationen zum Spielstand.
