@@ -7,3 +7,4 @@
     * [Gebaeudeliste](https://github.com/MilanKosticKIT/Plebus/wiki/Gebaeudeliste)
 * ### [Spielstandversionen](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Versionen)
   * #### [Spielstand Version 0.1](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Version-0.1)
+    * [Gebaeudeliste](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Version-0.1-Gebaeudeliste)
