@@ -1,6 +1,6 @@
 ## Enum
 ```
-Holzfäller
+Holzfaeller
 Steinbruch
 Fischerei
 Bauernhof
