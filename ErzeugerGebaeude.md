@@ -15,8 +15,9 @@ private long arbeitsFortschritt
 `private long produktionsAnfangZeitpunkt`  
 Die Zeit wird als Spielzeit gespeichert. Mit anderen Worten wie viel Zeit beim Spiel verstrichen ist.  
 <br>
-`private long produktionEndeZeitpunkt` 
-
+`private long produktionEndeZeitpunkt`  
+TBD  
+<br>
 `private long arbeitsFortschritt`  
 Der Wert der Variable hat unterschiedliche Bedeutungen.
 * Fall 1: **-1**  
