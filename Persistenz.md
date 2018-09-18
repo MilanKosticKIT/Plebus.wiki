@@ -13,8 +13,8 @@ Der Spielstand wird in einem Ordner gespeichert, dessen Name der Name des Spiels
       * Für jede Ressource die Anzahl, die enthalten ist (die Anzahl und Reihenfolge der verschiedenen Ressourcen wird anhand des Enums bestimmt).
   * Gebäudeliste
     * Liste der einzelnen Gebäude jeweils nach Typ getrennt (die Anzahl und Reihenfolge der Gebäudetypen wird durch die Reihenfolge des Enums bestimmt).
-  * Karte
-    * TODO
+* Karte
+  * TODO
 
 ## Laden
 ### Reihenfolge der Klassenerzeugung beim Laden
