@@ -1,4 +1,4 @@
-Die Anzahl und Reihenfolge der Listen der Gebäudetypen wird durch die Reihenfolge des Enums [Gebäudetypen]() bestimmt.  
+Die Anzahl und Reihenfolge der Listen der Gebäudetypen wird durch die Reihenfolge des Enums [Gebäudetypen](https://github.com/MilanKosticKIT/Plebus/wiki/GebaeudeTypen) bestimmt.  
 Einzelne Gebäude werden ... getrennt.  
 Einzelne Listen werden ... getrennt.  
 <br>
