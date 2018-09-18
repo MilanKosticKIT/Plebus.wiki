@@ -1,3 +1,4 @@
+## Enum
 ```
 Holz
 Stein
