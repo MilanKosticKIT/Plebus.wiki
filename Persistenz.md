@@ -10,10 +10,9 @@ Der Spielstand wird in einem Ordner gespeichert, dessen Name der Name des Spiels
   * Ressourcenmanager
     * Lagerkapazität
     * Ressourcenmenge
-      * Für jede Ressource die Anzahl, die enthalten ist (die Anzahl der verschiedenen Ressourcen wird anhand des Enums bestimmt)
+      * Für jede Ressource die Anzahl, die enthalten ist (die Anzahl und Reihenfolge der verschiedenen Ressourcen wird anhand des Enums bestimmt).
   * Gebäudeliste
-    * 
-
+    * Liste der einzelnen Gebäude jeweils nach Typ getrennt (die Anzahl und Reihenfolge der Gebäudetypen wird durch die Reihenfolge des Enums bestimmt).
 ## Laden
 ### Reihenfolge der Klassenerzeugung beim Laden
 1. Rasterfeld (ohne Gebäude)
