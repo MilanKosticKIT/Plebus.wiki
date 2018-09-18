@@ -1,4 +1,5 @@
 ## Speicherdateien
+Die Eingabe, Ausgabe kann mit einem Random Access File gelöst werden.
 Der Spielstand wird in einem Ordner gespeichert, dessen Name der Name des Spielstands ist. Folgende Dateien sind dort enthalten:
 * Allgemeindatei: Enthält allgemeine Informationen zum Spielstand.
   * Spielversionsnummer
@@ -10,7 +11,7 @@ Der Spielstand wird in einem Ordner gespeichert, dessen Name der Name des Spiels
     * Lagerkapazität
     * Ressourcenmenge
       * Für jede Ressource die Anzahl, die enthalten ist (die Anzahl und Reihenfolge der verschiedenen Ressourcen wird anhand des Enums bestimmt).
-  * Gebäudeliste
+  * [Gebäudeliste]()
     * Liste der einzelnen Gebäude jeweils nach Typ getrennt (die Anzahl und Reihenfolge der Gebäudetypen wird durch die Reihenfolge des Enums bestimmt).
 * Karte
   * TODO
@@ -28,4 +29,3 @@ Der Spielstand wird in einem Ordner gespeichert, dessen Name der Name des Spiels
 7. Gebäude
 
 ## Speichern
-
