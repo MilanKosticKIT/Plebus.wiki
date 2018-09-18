@@ -14,6 +14,7 @@ private long arbeitsFortschritt
 
 `private long produktionsAnfangZeitpunkt`  
 Die Zeit wird als Spielzeit gespeichert. Mit anderen Worten wie viel Zeit beim Spiel verstrichen ist.  
+<br>
 `private long produktionEndeZeitpunkt` 
 
 `private long arbeitsFortschritt`  
