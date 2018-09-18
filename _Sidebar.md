@@ -6,6 +6,7 @@
     * [ErzeugerGebaeude](https://github.com/MilanKosticKIT/Plebus/wiki/ErzeugerGebaeude)
     * [Gebaeudeliste](https://github.com/MilanKosticKIT/Plebus/wiki/Gebaeudeliste)
     * [GebaeudeTypen](https://github.com/MilanKosticKIT/Plebus/wiki/GebaeudeTypen)
+    * [Ressourcenmenge](https://github.com/MilanKosticKIT/Plebus/wiki/Ressourcenmenge)
 * ### [Spielstandversionen](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Versionen)
   * #### [Spielstand Version 0.1](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Version-0.1)
     * [Gebaeudeliste](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Version-0.1-Gebaeudeliste)
