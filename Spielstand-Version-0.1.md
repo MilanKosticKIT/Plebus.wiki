@@ -1,4 +1,6 @@
-## Speicherdateien
+## Speichern
+
+### Speicherdateien
 Die Eingabe, Ausgabe kann mit einem Random Access File gelöst werden.
 Der Spielstand wird in einem Ordner gespeichert, dessen Name der Name des Spielstands ist. Folgende Dateien sind dort enthalten:
 * Allgemeindatei: Enthält allgemeine Informationen zum Spielstand.
@@ -29,5 +31,3 @@ Der Spielstand wird in einem Ordner gespeichert, dessen Name der Name des Spiels
 <br><br>
 6. RessourcenMenge
 7. Gebäude
-
-## Speichern
