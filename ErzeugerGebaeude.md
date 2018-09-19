@@ -19,7 +19,7 @@ public void vollendeProduktion
 Die Zeit wird als Spielzeit gespeichert. Mit anderen Worten wie viel Zeit beim Spiel verstrichen ist.  
 <br>
 `private long produktionEndeZeitpunkt`  
-TBD  
+**TBD**  
 <br>
 `private long arbeitsFortschritt`  
 Der Wert der Variable hat unterschiedliche Bedeutungen.
