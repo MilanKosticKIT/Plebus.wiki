@@ -14,7 +14,9 @@ Der Spielstand wird in einem Ordner gespeichert, dessen Name der Name des Spiels
   * [Gebäudeliste](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Version-0.1-Gebaeudeliste)
     * Liste der einzelnen Gebäude jeweils nach Typ getrennt (die Anzahl und Reihenfolge der Gebäudetypen wird durch die Reihenfolge des Enums bestimmt).
 * Karte
-  * Liste der Rasterfelder. Zeilenweise Speicherung der Tabelle. Dabei werden einzelne Zellen durch das Trennzeichen **TBD** getrennt und die Zeilen durch ein weiteres Trennzeichen nach dem letzten Feld der Zeile. Im einzelnen Rasterfeld wird nur der Untergrund (int statt des Enums) gespeichert.
+  * X Länge der Karte.
+  * Y Länge der Karte.
+  * Liste der Rasterfelder. Zeilenweise Speicherung der Tabelle. Im einzelnen Rasterfeld wird nur der Untergrund (int statt des Enums) gespeichert.  
 
 ## Laden
 ### Reihenfolge der Klassenerzeugung beim Laden
