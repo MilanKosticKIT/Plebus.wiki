@@ -13,19 +13,29 @@ private Spieler besitzenderSpieler
 
 ### Methoden
 ```
-public **static**  RessourcenMenge getBauKosten()  
 public abstract RessourcenMenge getVerbesserungsKosten()  
 public abstract Set<BaugrundTypen> getBaugrundTypen()  
 public Spieler getBesitzendenSpieler() 
 public void stufeErhoehen (). 
 ```
 ## Erklärungen  
-
-Beim Bauen wird der Konstruktion aufgerufen aufgerufen
-
+Beim Bauen wird der Konstruktion aufgerufen.
+#### Attribute
 `private int gebaeudeStufe`  
   Spiegelt die aktuelle Stufe des Gebäudes wieder.  
   Beginnt bei 1 wenn das Gebäude gebaut wird und zählt kontinuierlich hoch.  
+<br>
+
+#### Methoden  
 
 `public abstract getVerbesserungsKosten () : RessourcenMenge`  
-  Gibt die RessourcenMenge zurück, in der die Kosten zum Verbessern des Gebäudes stehen.
+  Gibt die RessourcenMenge zurück, in der die Kosten zum Verbessern des Gebäudes stehen.  
+<br>
+`public abstract Set<BaugrundTypen> getBaugrundTypen`  
+**TBD**  
+<br>
+`public Spieler getBesitzendenSpieler()`  
+**TBD**  
+<br>
+`public void stufeErhoehen`  
+**TBD**  
