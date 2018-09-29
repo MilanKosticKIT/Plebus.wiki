@@ -2,7 +2,7 @@
 |----------------------------|------------------------|
 | Pausierbar                 | Ja                     |
 | Produziert                 | Holz                   |
-| Level                      | ? >1                   |
+| Level                      | 10                     |
 | Produziert beim verbessern | Nein                   |
 <br>
 Leveltabelle  
