@@ -1,5 +1,6 @@
-| GebäudeTyp                 | Produzierendes Gebäude |
+| Eigenschaften              | Ausprägungen           |
 |----------------------------|------------------------|
+| GebäudeTyp                 | Produzierendes Gebäude |
 | Pausierbar                 | Ja                     |
 | Produziert                 | Holz                   |
 | Level                      | 10                     |
