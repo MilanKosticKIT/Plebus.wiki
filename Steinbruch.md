@@ -1,10 +1,9 @@
-| GebäudeTyp                 | Produzierendes Gebäude |
-|----------------------------|------------------------|
-| Pausierbar                 | Ja                     |
-| Produziert                 | Stein                  |
-| Level                      | ? >1                   |
-| Produziert beim verbessern | Nein                   |
-<br>
-Leveltabelle
-<br>
+| Eigenschaften         | Ausprägungen |
+|-----------------------|--------------|
+| GebäudeTyp            | Lagerhaus    |
+| Produziert            | Stein        |
+| Pausierbar            | Ja           |
+| Level                 | 10           |
+| Aktiv beim Verbessern | Nein         |
+## Leveltabelle
 TBD
