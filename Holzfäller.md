@@ -3,7 +3,7 @@
 | GebäudeTyp                 | Produzierendes Gebäude |
 | Produziert                 | Holz                   |
 | Pausierbar                 | Ja                     |
-| Level                      | 10                     |
+| Maximales Level            | 10                     |
 | Aktiv beim verbessern      | Nein                   |
 ## Leveltabelle
 **TBD**
