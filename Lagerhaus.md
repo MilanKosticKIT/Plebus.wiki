@@ -1,7 +1,8 @@
-| GebäudeTyp            | Lagerhaus           |
+| Eigenschaften         | Ausprägungen        |
 |-----------------------|---------------------|
+| GebäudeTyp            | Lagerhaus           |
 | Pausierbar            | Nein                |
 | Level                 | 10                  |
-| Aktiv beim Verbessern | Mit altem Lagerwert |  
+| Aktiv beim Verbessern | Mit altem Lagerwert |
 ## Leveltabelle
 **TBD**
