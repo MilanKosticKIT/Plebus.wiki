@@ -3,7 +3,7 @@
 | GebäudeTyp            | Lagerhaus    |
 | Produziert            | Stein        |
 | Pausierbar            | Ja           |
-| Level                 | 10           |
+| Maximales Level       | 10           |
 | Aktiv beim Verbessern | Nein         |
 ## Leveltabelle
 **TBD**
