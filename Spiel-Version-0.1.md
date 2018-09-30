@@ -1,0 +1,1 @@
+Die Dokumentation für das Programm ist das [JavaDoc](blöde_sau.de)
