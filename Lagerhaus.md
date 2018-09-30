@@ -2,6 +2,7 @@
 |-----------------------|---------------------|
 | Breite                | 2                   |
 | Höhe                  | 2                   |
+| Untergrund            | Grasland            |
 | GebäudeTyp            | Lagerhaus           |
 | Pausierbar            | Nein                |
 | Maximales Level       | 10                  |
