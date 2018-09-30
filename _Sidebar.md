@@ -1,11 +1,12 @@
 * ## [Home](https://github.com/MilanKosticKIT/Plebus/wiki/)
 
-* ### [Spielversionen](https://github.com/MilanKosticKIT/Plebus/wiki/Spielversionen)
+* ### [Programmversionen](https://github.com/MilanKosticKIT/Plebus/wiki/Programmversionen)
+* ### Spielversionen
   * #### [Spiel Version 0.1](https://github.com/MilanKosticKIT/Plebus/wiki/Spiel-Version-0.1)
     * [Gebäude](https://github.com/MilanKosticKIT/Plebus/wiki/Gebäude)
     * [Spieler](https://github.com/MilanKosticKIT/Plebus/wiki/Spieler)
     * [Spielfeld](https://github.com/MilanKosticKIT/Plebus/wiki/Spielfeld)
-* ### [Spielstandversionen](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Versionen)
+* ### Spielstandversionen
   * #### [Spielstand Version 0.1](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Version-0.1)
     * [Gebaeudeliste](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Version-0.1-Gebaeudeliste)
 * ### Alte Seiten
