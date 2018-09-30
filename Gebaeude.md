@@ -1,41 +1,19 @@
-TBD
-
-### Attribute
-```
-private int hoeheY  
-private int breiteX  
-private positionX  
-private positionY  
-private int gebaeudeStufe  
-private Map<int,RessourcenMenge> verbesserungsKosten  
-private Spieler besitzenderSpieler 
-```
-
-### Methoden
-```
-public abstract RessourcenMenge getVerbesserungsKosten()  
-public abstract Set<BaugrundTypen> getBaugrundTypen()  
-public Spieler getBesitzendenSpieler() 
-public void stufeErhoehen (). 
-```
-## Erklärungen  
-Beim Bauen wird der Konstruktion aufgerufen.
-#### Attribute
-`private int gebaeudeStufe`  
-  Spiegelt die aktuelle Stufe des Gebäudes wieder.  
-  Beginnt bei 1 wenn das Gebäude gebaut wird und zählt kontinuierlich hoch.  
-<br>
-
-#### Methoden  
-
-`public abstract getVerbesserungsKosten () : RessourcenMenge`  
-  Gibt die RessourcenMenge zurück, in der die Kosten zum Verbessern des Gebäudes stehen.  
-<br>
-`public abstract Set<BaugrundTypen> getBaugrundTypen`  
-**TBD**  
-<br>
-`public Spieler getBesitzendenSpieler()`  
-**TBD**  
-<br>
-`public void stufeErhoehen`  
-**TBD**  
+Im Spiel wird aktuell zwischen 3 Gebäudearten unterschieden:
+* Erzeuger Gebäude
+* Lagerhaus
+* Wohnhaus
+## Erzeuger Gebäude  
+Diese Gebäude stellen Rohstoffe sowie Nahrung her:
+* [Holzfäller](https://github.com/MilanKosticKIT/plebus/wiki/Holzfäller) stellt Holz her.  
+* [Steinbruch](https://github.com/MilanKosticKIT/plebus/wiki/Steinbruch) stellt Stein her.  
+* [Fischerei](https://github.com/MilanKosticKIT/plebus/wiki/Fischerei) fängt Fisch.  
+* [Bauernhof](https://github.com/MilanKosticKIT/plebus/wiki/Bauernhof) stellt Brot her.  
+## [Lagerhaus](https://github.com/MilanKosticKIT/plebus/wiki/Lagerhaus)  
+Diese Art von Gebäude ermöglicht dem Spieler die Ressourcen Holz und Stein sowie die Nahrungsmittel Fisch und Brot zu Lagern. Das Lagerhaus alle Ressourcen gleichzeitig aufnehme, wobei die Lagerkapazität einzeln für die Elemente angewendet wird.  
+## [Wohnhaus](https://github.com/MilanKosticKIT/plebus/wiki/Wohnhaus)
+In diesen Gebäuden haben Bewohner platzt zu leben.
+Nach einer festgelegten Zeit verbrauchen die Bewohner Nahrung.
+Wenn nicht genügend Nahrung vorhanden ist würden Bewohner ausziehen.
+Danach wird basierend auf der verbleibenden Bewohneranzahl Geld generiert.
+War jedoch genügend Nahrung vorhanden ziehen, nach dem Geld generieren, Einwohner ein.
+Danach wiederholt sich der Ablauf von vorne.
