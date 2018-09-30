@@ -1,12 +1,13 @@
-| Eigenschaften         | Ausprägungen |
-|-----------------------|--------------|
-| Breite                | 2            |
-| Höhe                  | 2            |
-| GebäudeTyp            | Bauernhof    |
-| Produziert            | Brot         |
-| Pausierbar            | Ja           |
-| Level                 | 10           |
-| Aktiv beim Verbessern | Nein         |
+| Eigenschaften         | Ausprägungen           |
+|-----------------------|------------------------|
+| Breite                | 2                      |
+| Höhe                  | 2                      |
+| Untergrund            | Grasland               |
+| GebäudeTyp            | Produzierendes Gebäude |
+| Produziert            | Brot                   |
+| Pausierbar            | Ja                     |
+| Level                 | 10                     |
+| Aktiv beim Verbessern | Nein                   |
 ## Leveltabelle
 | Level | Baukosten                  | Bauzeit | Produziert | Produktionszeit |
 |-------|----------------------------|---------|------------|-----------------|
