@@ -2,6 +2,7 @@
 |-----------------------|---------------------|
 | Breite                | 2                   |
 | Höhe                  | 2                   |
+| Untergrund            | Grasland            |
 | GebäudeTyp            | Wohnhaus            |
 | Produziert            | Geld                |
 | Verbraucht            | Fisch, Brot         |
