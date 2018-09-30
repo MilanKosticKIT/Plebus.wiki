@@ -22,7 +22,7 @@
 | 9     | 17 Stein, 17 Geld | Direkt  | 1 Holz     | 00:00:02        |
 | 10    | 18 Stein, 18 Geld | Direkt  | 1 Holz     | 00:00:01        |
 ***
-[Spielversionen](https://github.com/MilanKosticKIT/plebus/wiki/Spielversionen) > 
+[Programmversionen](https://github.com/MilanKosticKIT/plebus/wiki/Programmversionen) > 
 [Spielversion 0.1](https://github.com/MilanKosticKIT/plebus/wiki/Spiel-Version-0.1) > 
 [Gebäude](https://github.com/MilanKosticKIT/plebus/wiki/Gebäude) > 
 [Holzfäller]()
