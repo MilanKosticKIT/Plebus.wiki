@@ -1,1 +1,6 @@
-Die Dokumentation für das Programm ist das [JavaDoc](blöde_sau.de)
+Die Dokumentation für das Programm ist das [JavaDoc](https://www.blöde_sau.de)
+
+In dieser Version gibt es [Spieler](https://github.com/MilanKosticKIT/Plebus/wiki/Spieler)
+ die [Gebäude](https://github.com/MilanKosticKIT/Plebus/wiki//Gebäude)
+ besitzt die auf Rasterfelder des [Spielfeld](https://github.com/MilanKosticKIT/Plebus/wiki/Spielfeld)
+ gebaut werden können.
