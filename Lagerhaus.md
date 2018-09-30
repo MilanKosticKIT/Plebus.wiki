@@ -1,5 +1,7 @@
 | Eigenschaften         | Ausprägungen        |
 |-----------------------|---------------------|
+| Breite                | 2                   |
+| Höhe                  | 2                   |
 | GebäudeTyp            | Lagerhaus           |
 | Pausierbar            | Nein                |
 | Maximales Level       | 10                  |
@@ -17,3 +19,8 @@
 | 8     | 11 Holz, 11 Stein, 11 Geld | Direkt  | 80             |
 | 9     | 12 Holz, 12 Stein, 12 Geld | Direkt  | 90             |
 | 10    | 13 Holz, 13 Stein, 13 Geld | Direkt  | 100            |
+***
+[Spielversionen](https://github.com/MilanKosticKIT/plebus/wiki/Spielversionen) > 
+[Spielversion 0.1](https://github.com/MilanKosticKIT/plebus/wiki/Spiel-Version-0.1) > 
+[Gebäude](https://github.com/MilanKosticKIT/plebus/wiki/Gebäude) > 
+[Lagerhaus]()
