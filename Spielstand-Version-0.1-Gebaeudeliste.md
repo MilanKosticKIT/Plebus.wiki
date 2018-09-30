@@ -22,6 +22,6 @@ Bei Wohnhaus allerdings werden nach den Gebäudedaten die folgenden angehängt:
 * long produktionEndeZeitpunkt
 * int bewohnerAnzahl
 ***
-[Spielversionen](https://github.com/MilanKosticKIT/Plebus/wiki/Spielversionen) > 
+[Programmversionen](https://github.com/MilanKosticKIT/Plebus/wiki/Programmversionen) > 
 [Spielstand Version 0.1](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Version-0.1) >
 [Spielstand Version 0.1 Gebaeudeliste]()
