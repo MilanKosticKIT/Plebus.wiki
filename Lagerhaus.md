@@ -21,7 +21,7 @@
 | 9     | 12 Holz, 12 Stein, 12 Geld | Direkt  | 90             |
 | 10    | 13 Holz, 13 Stein, 13 Geld | Direkt  | 100            |
 ***
-[Spielversionen](https://github.com/MilanKosticKIT/plebus/wiki/Spielversionen) > 
+[Programmversionen](https://github.com/MilanKosticKIT/plebus/wiki/Programmversionen) > 
 [Spielversion 0.1](https://github.com/MilanKosticKIT/plebus/wiki/Spiel-Version-0.1) > 
 [Gebäude](https://github.com/MilanKosticKIT/plebus/wiki/Gebäude) > 
 [Lagerhaus]()
