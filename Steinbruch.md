@@ -1,5 +1,7 @@
 | Eigenschaften         | Ausprägungen |
 |-----------------------|--------------|
+| Breite                | 2            |
+| Hoehe                 | 2            |
 | GebäudeTyp            | Lagerhaus    |
 | Produziert            | Stein        |
 | Pausierbar            | Ja           |
@@ -18,3 +20,8 @@
 | 8     | 16 Holz, 16 Geld | Direkt  | 1 Stein    | 00:00:03        |
 | 9     | 17 Holz, 17 Geld | Direkt  | 1 Stein    | 00:00:02        |
 | 10    | 18 Holz, 18 Geld | Direkt  | 1 Stein    | 00:00:01        |
+***
+[Spielversionen](https://github.com/MilanKosticKIT/plebus/wiki/Spielversionen) > 
+[Spielversion 0.1](https://github.com/MilanKosticKIT/plebus/wiki/Spiel-Version-0.1) > 
+[Gebäude](https://github.com/MilanKosticKIT/plebus/wiki/Gebäude) > 
+[Steinbruch]()
