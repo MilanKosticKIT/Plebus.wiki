@@ -7,7 +7,7 @@
 | Level                 | 10                  |
 | Aktiv beim Verbessern | Ja, mit altem Level |
 ## Leveltabelle
-| Level | Baukosten         | Bauzeit | Wohnraum | Abbrechnungsitervall | Nahrungsverprauch pro Bewohner | Veränderung pro Intervall |
+| Level | Baukosten         | Bauzeit | Wohnraum | Abbrechnungsitervall | Nahrungsverprauch pro Bewohner | Bevölkerungsveränderung pro Intervall |
 |-------|-------------------|---------|----------|----------------------|--------------------------------|---------------------------|
 | 1     | 10 Holz, 10 Stein | Direkt  | 10       | 00:01:00             | 1 Fisch / 1 Brot               | 1 / 0 / -1                |
 | 2     | 11 Holz, 11 Stein | Direkt  | 20       | 00:01:00             | 1 Fisch / 1 Brot               | 1 / 0 / -1                |
