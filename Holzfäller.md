@@ -1,10 +1,12 @@
-| Eigenschaften              | Ausprägungen           |
-|----------------------------|------------------------|
-| GebäudeTyp                 | Produzierendes Gebäude |
-| Produziert                 | Holz                   |
-| Pausierbar                 | Ja                     |
-| Maximales Level            | 10                     |
-| Aktiv beim verbessern      | Nein                   |
+| Eigenschaften         | Ausprägungen           |
+|-----------------------|------------------------|
+| Breite                | 2                      |
+| Höhe                  | 2                      |
+| GebäudeTyp            | Produzierendes Gebäude |
+| Produziert            | Holz                   |
+| Pausierbar            | Ja                     |
+| Maximales Level       | 10                     |
+| Aktiv beim verbessern | Nein                   |
 ## Leveltabelle
 | Level | Baukosten         | Bauzeit | Produziert | Produktionszeit |
 |-------|-------------------|---------|------------|-----------------|
@@ -18,3 +20,8 @@
 | 8     | 16 Stein, 16 Geld | Direkt  | 1 Holz     | 00:00:03        |
 | 9     | 17 Stein, 17 Geld | Direkt  | 1 Holz     | 00:00:02        |
 | 10    | 18 Stein, 18 Geld | Direkt  | 1 Holz     | 00:00:01        |
+***
+[Spielversionen](https://github.com/MilanKosticKIT/plebus/wiki/Spielversionen) > 
+[Spielversion 0.1](https://github.com/MilanKosticKIT/plebus/wiki/Spiel-Version-0.1) > 
+[Gebäude](https://github.com/MilanKosticKIT/plebus/wiki/Gebäude) > 
+[Holzfäller]()
