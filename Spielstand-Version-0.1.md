@@ -31,3 +31,6 @@ Der Spielstand wird in einem Ordner gespeichert, dessen Name der Name des Spiels
 <br><br>
 6. RessourcenMenge
 7. Gebäude
+***
+[Spielversionen](https://github.com/MilanKosticKIT/Plebus/wiki/Spielversionen) > 
+[Spielstand Version 0.1]()
