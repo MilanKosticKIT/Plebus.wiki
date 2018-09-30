@@ -23,7 +23,7 @@
 | 9     | 18 Holz, 18 Stein | Direkt  | 90       | 00:01:00             | 1 Fisch / 1 Brot               | 1 / 0 / -1                |
 | 10    | 19 Holz, 19 Stein | Direkt  | 100      | 00:01:00             | 1 Fisch / 1 Brot               | 1 / 0 / -1                |
 ***
-[Spielversionen](https://github.com/MilanKosticKIT/plebus/wiki/Spielversionen) > 
+[Programmversionen](https://github.com/MilanKosticKIT/plebus/wiki/Programmversionen) > 
 [Spielversion 0.1](https://github.com/MilanKosticKIT/plebus/wiki/Spiel-Version-0.1) > 
 [Gebäude](https://github.com/MilanKosticKIT/plebus/wiki/Gebäude) > 
 [Wohnhaus]()
