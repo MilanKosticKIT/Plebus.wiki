@@ -1,7 +1,7 @@
 | Eigenschaften         | Ausprägungen |
 |-----------------------|--------------|
 | Breite                | 2            |
-| Hoehe                 | 2            |
+| Höhe                  | 2            |
 | GebäudeTyp            | Lagerhaus    |
 | Produziert            | Stein        |
 | Pausierbar            | Ja           |
