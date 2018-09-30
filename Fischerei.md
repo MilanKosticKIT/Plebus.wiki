@@ -1,5 +1,7 @@
 | Eigenschaften         | Ausprägungen |
 |-----------------------|--------------|
+| Breite                | 2            |
+| Höhe                  | 2            |
 | GebäudeTyp            | Fischerei    |
 | Produziert            | Fisch        |
 | Pausierbar            | Ja           |
@@ -18,3 +20,8 @@
 | 8     | 17 Holz, 17 Stein, 17 Geld | Direkt  | 1 Fisch    | 00:00:03        |
 | 9     | 18 Holz, 18 Stein, 18 Geld | Direkt  | 1 Fisch    | 00:00:02        |
 | 10    | 19 Holz, 19 Stein, 19 Geld | Direkt  | 1 Fisch    | 00:00:01        |
+***
+[Spielversionen](https://github.com/MilanKosticKIT/plebus/wiki/Spielversionen) > 
+[Spielversion 0.1](https://github.com/MilanKosticKIT/plebus/wiki/Spiel-Version-0.1) > 
+[Gebäude](https://github.com/MilanKosticKIT/plebus/wiki/Gebäude) > 
+[Fischerei]()
