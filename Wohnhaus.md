@@ -25,4 +25,4 @@
 [Spielversionen](https://github.com/MilanKosticKIT/plebus/wiki/Spielversionen) > 
 [Spielversion 0.1](https://github.com/MilanKosticKIT/plebus/wiki/Spiel-Version-0.1) > 
 [Gebäude](https://github.com/MilanKosticKIT/plebus/wiki/Gebäude) > 
-[Holzfäller]()
+[Wohnhaus]()
