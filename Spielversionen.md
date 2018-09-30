@@ -1,3 +1,3 @@
-| Spielversion | Kompatible Spielstand Version |
-|--------------|-------------------------------|
-| 0.1          | 0.1                           |
+| Spielversion                                                           | Kompatible Spielstand Version                                               |
+|------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| [0.1](https://github.com/MilanKosticKIT/Plebus/wiki/Spiel-Version-0.1) | [0.1](https://github.com/MilanKosticKIT/Plebus/wiki/Spielstand-Version-0.1) |
