@@ -18,6 +18,6 @@ Danach wird basierend auf der verbleibenden Bewohneranzahl Geld generiert.
 War jedoch genügend Nahrung vorhanden ziehen, nach dem Geld generieren, Einwohner ein.
 Danach wiederholt sich der Ablauf von vorne.
 ***
-[Spielversionen](https://github.com/MilanKosticKIT/plebus/wiki/Spielversionen) > 
+[Programmversionen](https://github.com/MilanKosticKIT/plebus/wiki/Programmversionen) > 
 [Spielversion 0.1](https://github.com/MilanKosticKIT/plebus/wiki/Spiel-Version-0.1) > 
 [Gebäude]()  
